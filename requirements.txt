@@ -1,0 +1,6 @@
+# Exact original versions are not fully available; see REPRO.md.
+numpy
+gymnasium==1.4.0
+matplotlib
+torch==2.14.0
+reportlab
